@@ -1,0 +1,19 @@
+name = "app"
+main = "src/index.ts"
+compatibility_date = "2025-10-11"
+
+# Add a binding for Workers AI. This gives our code a shortcut to call AI models.
+[ai]
+binding = "AI"
+
+# Add a binding for our Agent. This tells Cloudflare we have a special
+# kind of Worker that needs its own memory (a Durable Object).
+#[durable_objects]
+#bindings = [
+#  { name = "SCENE_AGENT", class_name = "SceneAgent" }
+#]
+
+# Enable the database ("notebook") for our Agent.
+#[[migrations]]
+#tag = "v1"
+#new_classes = ["SceneAgent"]
